@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Video Loop</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+            background: #000;
+        }
+
+        .video-container {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #000;
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="video-container">
+        <!-- YouTube embed with autoplay, muted, and loop parameters -->
+        <iframe 
+            src="https://www.youtube.com/embed/325EksZq4Lk?autoplay=1&mute=1&loop=1&playlist=325EksZq4Lk&controls=0&modestbranding=1"
+            allowfullscreen
+            allow="autoplay; encrypted-media"
+            loading="lazy">
+        </iframe>
+    </div>
+</body>
+</html>
